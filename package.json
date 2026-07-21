@@ -1,0 +1,15 @@
+{
+  "name": "node-ai-basico",
+  "version": "1.0.0",
+  "description": "Backend Node basico com um endpoint de chat com IA",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2"
+  }
+}
